@@ -1,0 +1,18 @@
+# Android Studio
+*.iml
+.gradle/
+.idea/
+local.properties
+*.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# App build outputs
+app/build/
+app/release/
+
+# Keystore
+*.jks
+*.keystore

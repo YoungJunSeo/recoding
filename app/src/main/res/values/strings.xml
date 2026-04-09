@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">YouTube 자동 녹화</string>
+    <string name="accessibility_service_label">YouTube 자동 녹화 서비스</string>
+    <string name="accessibility_service_description">유튜브 앱의 영상 재생을 감지하고 자동으로 전체화면 전환 및 화면 녹화를 시작합니다.</string>
+</resources>
